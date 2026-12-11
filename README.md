@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/alejandrobujan/dbsw-battle-arena/releases/latest"><img src="https://img.shields.io/badge/download-v1.3-f59e0b?style=for-the-badge" alt="Download v1.3"></a>
+  <a href="https://github.com/alejandrobujan/dbsw-battle-arena/releases/latest"><img src="https://img.shields.io/badge/download-v1.4-f59e0b?style=for-the-badge" alt="Download v1.4"></a>
   <a href="https://www.romhacking.net/hacks/10080/"><img src="https://img.shields.io/badge/romhacking.net-hack%20%2310080-1f6feb?style=for-the-badge" alt="Romhacking.net"></a>
   <a href="#license--licencia"><img src="https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey?style=for-the-badge" alt="License: CC BY-NC-SA 4.0"></a>
 </p>
@@ -14,7 +14,7 @@
 <p align="center"><img src="screenshots/all.gif" alt="Battle Arena" width="320"></p>
 
 <p align="center">
-  <a href="https://github.com/alejandrobujan/dbsw-battle-arena/releases/latest"><b>Download v1.3</b></a>
+  <a href="https://github.com/alejandrobujan/dbsw-battle-arena/releases/latest"><b>Download v1.4</b></a>
   &nbsp;·&nbsp; <a href="https://www.romhacking.net/hacks/10080/">Romhacking.net</a>
   &nbsp;·&nbsp; <a href="#english">English</a>
   &nbsp;·&nbsp; <a href="#español">Español</a>
@@ -31,13 +31,28 @@
 ## English
 
 A pure fighting version of Supersonic Warriors 2, with no story mode: Arena (free
-battles), DB Battle (a run of rounds against rival teams), Practice and Options. The
-battle engine is the original one.
+battles), VS (wireless, two DS), DB Battle (a run of rounds against rival teams),
+Maximum (three ranks of battles), Practice and Options. The battle engine is the
+original one.
 
 Several new characters never seen in the original Supersonic Warriors games are
 waiting to be unlocked in battle. Find out who they are.
 
 Also listed on [Romhacking.net](https://www.romhacking.net/hacks/10080/).
+
+### What's new in 1.4
+
+- Maximum mode is back: Novice, Hard and Mania, 20 battles each, with new rivals, stages
+  and superbosses. Each rank raises your team's Dragon Power limit, and clearing Mania
+  has its reward.
+- Wireless VS is back: two DS, each picking its own team, with the mod's characters and
+  stages.
+- New characters to unlock in battle, some of them supports.
+- New team attacks and new ultimates.
+- Own entrances and transformations in battle (L) for several of the new characters.
+- New sprites hand-drawn by pixel artists for many characters.
+- Character select rebuilt.
+- Credits of the team on the intro, and the version on the title screen.
 
 ### What's new in 1.3
 
@@ -83,24 +98,31 @@ Also listed on [Romhacking.net](https://www.romhacking.net/hacks/10080/).
    | MD5 | `dffae2dfce8cb052197094d488b96042` |
    | CRC32 | `0e001277` |
 
-2. Apply [`patch/DBSW-BattleArena-v1.3.xdelta`](patch/DBSW-BattleArena-v1.3.xdelta) to it with any xdelta tool:
+2. Apply [`patch/DBSW-BattleArena-v1.4.xdelta`](patch/DBSW-BattleArena-v1.4.xdelta) to it with any xdelta tool:
    - [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) (in a browser)
    - Delta Patcher (Windows / macOS / Linux)
-   - command line: `xdelta3 -d -s original.nds DBSW-BattleArena-v1.3.xdelta battle_arena.nds`
+   - command line: `xdelta3 -d -s original.nds DBSW-BattleArena-v1.4.xdelta battle_arena.nds`
 3. The patched ROM must match:
 
    | | |
    |---|---|
-   | SHA-1 | `03b2d2021d642d02d9d5a87834bb5ffab66a5054` |
-   | MD5 | `3441a021ea8ee4feb0f476f0fab62623` |
+   | SHA-1 | `5581d764e6fba16ba2b66630cda52bd11bcfc6f5` |
+   | MD5 | `289ca438f0b4197cb41cdae2d20c41d6` |
 
 4. Play it on a flashcart or an emulator (melonDS, DeSmuME…).
 
 ### Credits & reuse
 
+Made by **Alejandro Buján** ([alejandrobujan.com](https://alejandrobujan.com)), with new
+sprites hand-drawn by the pixel artists
+[Zendrick10](https://github.com/Zendrick10) ([DeviantArt](https://www.deviantart.com/erickjcrack507)),
+[markinhao8826](https://github.com/markinhao8826) and
+[gogettoyhangettossjetc-spec](https://github.com/gogettoyhangettossjetc-spec), with SrApolo0 and
+gabrielmouzo ([DeviantArt](https://www.deviantart.com/gabrielmouzo)).
+
 If you build on this hack (a patch on top of it, a port, a video, a translation…),
-please credit **Alejandro Buján** ([alejandrobujan.com](https://alejandrobujan.com)) and
-link this repository. That is also what the license below asks for.
+please credit the original creators and link this repository. That is also what the
+license below asks for.
 
 ### Contributing & contact
 
@@ -110,13 +132,29 @@ Open an issue or write to **[hi@alejandrobujan.com](mailto:hi@alejandrobujan.com
 ## Español
 
 Una versión de puro combate de Supersonic Warriors 2, sin modo historia: Arena
-(combates libres), DB Battle (una serie de rondas contra equipos rivales), Práctica y
-Opciones. El motor de combate es el original.
+(combates libres), VS (inalámbrico, dos DS), DB Battle (una serie de rondas contra
+equipos rivales), Maximum (tres rangos de combates), Práctica y Opciones. El motor de
+combate es el original.
 
 Unos cuantos personajes nuevos, inéditos en la saga original de Supersonic Warriors,
 esperan a ser desbloqueados combatiendo. Descubre quiénes son.
 
 También está en [Romhacking.net](https://www.romhacking.net/hacks/10080/).
+
+### Novedades de la 1.4
+
+- Vuelve el modo Maximum: Novice, Hard y Mania, 20 combates cada uno, con rivales,
+  escenarios y superjefes nuevos. Cada rango sube el límite de Dragon Power del equipo,
+  y completar Mania tiene premio.
+- Vuelve el VS inalámbrico: dos DS, cada una elige su equipo, con los personajes y
+  escenarios del mod.
+- Personajes nuevos que desbloquear combatiendo, algunos de ellos apoyos.
+- Ataques en equipo y ataques definitivos nuevos.
+- Entradas propias y transformaciones en combate (L) para varios de los personajes
+  nuevos.
+- Sprites nuevos dibujados a mano por pixel artists para muchos personajes.
+- Selección de personaje rehecha.
+- Créditos del equipo en la intro y la versión en la pantalla de título.
 
 ### Novedades de la 1.3
 
@@ -164,24 +202,31 @@ También está en [Romhacking.net](https://www.romhacking.net/hacks/10080/).
    | MD5 | `dffae2dfce8cb052197094d488b96042` |
    | CRC32 | `0e001277` |
 
-2. Aplícale [`patch/DBSW-BattleArena-v1.3.xdelta`](patch/DBSW-BattleArena-v1.3.xdelta) con cualquier herramienta xdelta:
+2. Aplícale [`patch/DBSW-BattleArena-v1.4.xdelta`](patch/DBSW-BattleArena-v1.4.xdelta) con cualquier herramienta xdelta:
    - [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) (en el navegador)
    - Delta Patcher (Windows / macOS / Linux)
-   - línea de comandos: `xdelta3 -d -s original.nds DBSW-BattleArena-v1.3.xdelta battle_arena.nds`
+   - línea de comandos: `xdelta3 -d -s original.nds DBSW-BattleArena-v1.4.xdelta battle_arena.nds`
 3. La ROM parcheada debe coincidir con:
 
    | | |
    |---|---|
-   | SHA-1 | `03b2d2021d642d02d9d5a87834bb5ffab66a5054` |
-   | MD5 | `3441a021ea8ee4feb0f476f0fab62623` |
+   | SHA-1 | `5581d764e6fba16ba2b66630cda52bd11bcfc6f5` |
+   | MD5 | `289ca438f0b4197cb41cdae2d20c41d6` |
 
 4. Juega en una flashcart o un emulador (melonDS, DeSmuME…).
 
 ### Créditos y reutilización
 
+Hecho por **Alejandro Buján** ([alejandrobujan.com](https://alejandrobujan.com)), con
+sprites nuevos dibujados a mano por los pixel artists
+[Zendrick10](https://github.com/Zendrick10) ([DeviantArt](https://www.deviantart.com/erickjcrack507)),
+[markinhao8826](https://github.com/markinhao8826) y
+[gogettoyhangettossjetc-spec](https://github.com/gogettoyhangettossjetc-spec), con SrApolo0 y
+gabrielmouzo ([DeviantArt](https://www.deviantart.com/gabrielmouzo)).
+
 Si construyes sobre este hack (un parche encima, un port, un vídeo, una traducción…),
-menciona a **Alejandro Buján** ([alejandrobujan.com](https://alejandrobujan.com)) y enlaza
-este repositorio. Es también lo que pide la licencia de abajo.
+menciona a los creadores originales y enlaza este repositorio. Es también lo que pide la
+licencia de abajo.
 
 ### Colaboraciones y contacto
 
